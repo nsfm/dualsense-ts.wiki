@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[src/elements/motion.ts:6](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/motion.ts#L6)
+[src/elements/motion.ts:6](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/motion.ts#L6)
 
 ___
 
@@ -35,4 +35,4 @@ ___
 
 #### Defined in
 
-[src/elements/motion.ts:5](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/motion.ts#L5)
+[src/elements/motion.ts:5](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/motion.ts#L5)

@@ -26,7 +26,7 @@
 
 #### Defined in
 
-[src/elements/unisense.ts:10](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/unisense.ts#L10)
+[src/elements/unisense.ts:10](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/unisense.ts#L10)
 
 ___
 
@@ -36,7 +36,7 @@ ___
 
 #### Defined in
 
-[src/elements/unisense.ts:9](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/unisense.ts#L9)
+[src/elements/unisense.ts:9](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/unisense.ts#L9)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:6](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L6)
+[src/input.ts:6](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L6)
 
 ___
 
@@ -64,7 +64,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:5](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L5)
+[src/input.ts:5](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L5)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:8](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L8)
+[src/input.ts:8](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L8)
 
 ___
 
@@ -92,7 +92,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:7](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L7)
+[src/input.ts:7](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L7)
 
 ___
 
@@ -102,4 +102,4 @@ ___
 
 #### Defined in
 
-[src/elements/unisense.ts:8](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/unisense.ts#L8)
+[src/elements/unisense.ts:8](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/unisense.ts#L8)

@@ -22,8 +22,6 @@
 - [Dualsense](../wiki/Dualsense)
 - [DualsenseHID](../wiki/DualsenseHID)
 - [Gyroscope](../wiki/Gyroscope)
-- [Haptic](../wiki/Haptic)
-- [Indicator](../wiki/Indicator)
 - [Input](../wiki/Input)
 - [Momentary](../wiki/Momentary)
 - [Motion](../wiki/Motion)
@@ -47,16 +45,8 @@
 - [Degrees](../wiki/Exports#degrees)
 - [Force](../wiki/Exports#force)
 - [InputEvent](../wiki/Exports#inputevent)
-- [Intensity](../wiki/Exports#intensity)
 - [Magnitude](../wiki/Exports#magnitude)
 - [Radians](../wiki/Exports#radians)
-
-### Variables
-
-- [InputChanged](../wiki/Exports#inputchanged)
-- [InputIcon](../wiki/Exports#inputicon)
-- [InputName](../wiki/Exports#inputname)
-- [InputSet](../wiki/Exports#inputset)
 
 ### Functions
 
@@ -73,7 +63,7 @@ A numeric value between 0 and 360.
 
 #### Defined in
 
-[src/math.ts:9](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/math.ts#L9)
+[src/math.ts:9](https://github.com/nsfm/dualsense-ts/blob/913735c/src/math.ts#L9)
 
 ___
 
@@ -85,7 +75,7 @@ A numeric value between -1 and 1.
 
 #### Defined in
 
-[src/math.ts:19](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/math.ts#L19)
+[src/math.ts:19](https://github.com/nsfm/dualsense-ts/blob/913735c/src/math.ts#L19)
 
 ___
 
@@ -95,19 +85,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:34](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L34)
-
-___
-
-### Intensity
-
-Ƭ **Intensity**: `number`
-
-A numeric value between 0 and 1.
-
-#### Defined in
-
-[src/math.ts:24](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/math.ts#L24)
+[src/input.ts:42](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L42)
 
 ___
 
@@ -119,7 +97,7 @@ A numeric value between 0 and 1.
 
 #### Defined in
 
-[src/math.ts:14](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/math.ts#L14)
+[src/math.ts:14](https://github.com/nsfm/dualsense-ts/blob/913735c/src/math.ts#L14)
 
 ___
 
@@ -131,47 +109,7 @@ A numeric value between ±Math.PI.
 
 #### Defined in
 
-[src/math.ts:4](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/math.ts#L4)
-
-## Variables
-
-### InputChanged
-
-• `Const` **InputChanged**: typeof [`InputChanged`](../wiki/Exports#inputchanged)
-
-#### Defined in
-
-[src/input.ts:27](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L27)
-
-___
-
-### InputIcon
-
-• `Const` **InputIcon**: typeof [`InputIcon`](../wiki/Exports#inputicon)
-
-#### Defined in
-
-[src/input.ts:32](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L32)
-
-___
-
-### InputName
-
-• `Const` **InputName**: typeof [`InputName`](../wiki/Exports#inputname)
-
-#### Defined in
-
-[src/input.ts:31](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L31)
-
-___
-
-### InputSet
-
-• `Const` **InputSet**: typeof [`InputSet`](../wiki/Exports#inputset)
-
-#### Defined in
-
-[src/input.ts:30](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L30)
+[src/math.ts:4](https://github.com/nsfm/dualsense-ts/blob/913735c/src/math.ts#L4)
 
 ## Functions
 
@@ -191,7 +129,7 @@ ___
 
 #### Defined in
 
-[src/hid/dualsense_hid.ts:51](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/dualsense_hid.ts#L51)
+[src/hid/dualsense_hid.ts:51](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/dualsense_hid.ts#L51)
 
 ___
 
@@ -211,4 +149,4 @@ ___
 
 #### Defined in
 
-[src/hid/dualsense_hid.ts:56](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/dualsense_hid.ts#L56)
+[src/hid/dualsense_hid.ts:56](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/dualsense_hid.ts#L56)

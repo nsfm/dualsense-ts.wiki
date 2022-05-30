@@ -10,17 +10,8 @@
 
 ## Table of contents
 
-### Constructors
-
-- [constructor](../wiki/Momentary#constructor)
-
 ### Properties
 
-- [[InputChanged]](../wiki/Momentary#%5Binputchanged%5D)
-- [[InputChildless]](../wiki/Momentary#%5Binputchildless%5D)
-- [[InputIcon]](../wiki/Momentary#%5Binputicon%5D)
-- [[InputName]](../wiki/Momentary#%5Binputname%5D)
-- [[InputParent]](../wiki/Momentary#%5Binputparent%5D)
 - [id](../wiki/Momentary#id)
 - [lastChange](../wiki/Momentary#lastchange)
 - [lastInput](../wiki/Momentary#lastinput)
@@ -33,20 +24,10 @@
 
 ### Accessors
 
-- [[toStringTag]](../wiki/Momentary#%5Btostringtag%5D)
 - [active](../wiki/Momentary#active)
 
 ### Methods
 
-- [[InputAdopt]](../wiki/Momentary#%5Binputadopt%5D)
-- [[InputChangedPrimitive]](../wiki/Momentary#%5Binputchangedprimitive%5D)
-- [[InputChangedThreshold]](../wiki/Momentary#%5Binputchangedthreshold%5D)
-- [[InputChangedVirtual]](../wiki/Momentary#%5Binputchangedvirtual%5D)
-- [[InputSetComparison]](../wiki/Momentary#%5Binputsetcomparison%5D)
-- [[InputSet]](../wiki/Momentary#%5Binputset%5D)
-- [[asyncIterator]](../wiki/Momentary#%5Basynciterator%5D)
-- [[custom]](../wiki/Momentary#%5Bcustom%5D)
-- [[toPrimitive]](../wiki/Momentary#%5Btoprimitive%5D)
 - [addListener](../wiki/Momentary#addlistener)
 - [emit](../wiki/Momentary#emit)
 - [eventNames](../wiki/Momentary#eventnames)
@@ -71,112 +52,7 @@
 - [once](../wiki/Momentary#once-1)
 - [setMaxListeners](../wiki/Momentary#setmaxlisteners-1)
 
-## Constructors
-
-### constructor
-
-• **new Momentary**(`params?`)
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `params?` | [`InputParams`](../wiki/InputParams) |
-
-#### Inherited from
-
-[Input](../wiki/Input).[constructor](../wiki/Input#constructor)
-
-#### Defined in
-
-[src/input.ts:102](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L102)
-
 ## Properties
-
-### [InputChanged]
-
-• **[InputChanged]**: (`state`: `boolean`, `newState`: `boolean`) => `boolean`
-
-#### Type declaration
-
-▸ (`state`, `newState`): `boolean`
-
-##### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `state` | `boolean` |
-| `newState` | `boolean` |
-
-##### Returns
-
-`boolean`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputChanged]](../wiki/Input#%5Binputchanged%5D)
-
-#### Defined in
-
-[src/input.ts:124](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L124)
-
-___
-
-### [InputChildless]
-
-• **[InputChildless]**: `boolean` = `true`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputChildless]](../wiki/Input#%5Binputchildless%5D)
-
-#### Defined in
-
-[src/input.ts:158](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L158)
-
-___
-
-### [InputIcon]
-
-• `Readonly` **[InputIcon]**: `string`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputIcon]](../wiki/Input#%5Binputicon%5D)
-
-#### Defined in
-
-[src/input.ts:153](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L153)
-
-___
-
-### [InputName]
-
-• `Readonly` **[InputName]**: `string`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputName]](../wiki/Input#%5Binputname%5D)
-
-#### Defined in
-
-[src/input.ts:150](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L150)
-
-___
-
-### [InputParent]
-
-• `Optional` **[InputParent]**: [`Input`](../wiki/Input)<`unknown`\>
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputParent]](../wiki/Input#%5Binputparent%5D)
-
-#### Defined in
-
-[src/input.ts:156](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L156)
-
-___
 
 ### id
 
@@ -188,7 +64,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:58](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L58)
+[src/input.ts:70](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L70)
 
 ___
 
@@ -196,13 +72,15 @@ ___
 
 • **lastChange**: `number`
 
+Timestamp of the last received input that changed the state.
+
 #### Inherited from
 
 [Input](../wiki/Input).[lastChange](../wiki/Input#lastchange)
 
 #### Defined in
 
-[src/input.ts:61](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L61)
+[src/input.ts:75](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L75)
 
 ___
 
@@ -210,13 +88,15 @@ ___
 
 • **lastInput**: `number`
 
+Timestamp of the last received input, even if it didn't change the state.
+
 #### Inherited from
 
 [Input](../wiki/Input).[lastInput](../wiki/Input#lastinput)
 
 #### Defined in
 
-[src/input.ts:64](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L64)
+[src/input.ts:80](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L80)
 
 ___
 
@@ -226,11 +106,11 @@ ___
 
 #### Overrides
 
-[Input](../wiki/Input).[state](../wiki/Input#state)
+Input.state
 
 #### Defined in
 
-[src/elements/momentary.ts:4](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/momentary.ts#L4)
+[src/elements/momentary.ts:4](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/momentary.ts#L4)
 
 ___
 
@@ -238,13 +118,15 @@ ___
 
 • **threshold**: `number` = `0`
 
+Ignore state changes smaller than this threshold (numeric inputs only).
+
 #### Inherited from
 
 [Input](../wiki/Input).[threshold](../wiki/Input#threshold)
 
 #### Defined in
 
-[src/input.ts:67](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L67)
+[src/input.ts:85](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L85)
 
 ___
 
@@ -314,24 +196,6 @@ node_modules/@types/node/events.d.ts:300
 
 ## Accessors
 
-### [toStringTag]
-
-• `get` **[toStringTag]**(): `string`
-
-#### Returns
-
-`string`
-
-#### Inherited from
-
-Input.\_\_@toStringTag@66
-
-#### Defined in
-
-[src/input.ts:145](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L145)
-
-___
-
 ### active
 
 • `get` **active**(): `boolean`
@@ -346,215 +210,9 @@ Input.active
 
 #### Defined in
 
-[src/elements/momentary.ts:6](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/momentary.ts#L6)
+[src/elements/momentary.ts:6](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/momentary.ts#L6)
 
 ## Methods
-
-### [InputAdopt]
-
-▸ **[InputAdopt]**(): `void`
-
-Cascade events from nested Inputs.
-And decide if this is the root Input.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputAdopt]](../wiki/Input#%5Binputadopt%5D)
-
-#### Defined in
-
-[src/input.ts:164](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L164)
-
-___
-
-### [InputChangedPrimitive]
-
-▸ **[InputChangedPrimitive]**(`state`, `newState`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `state` | `boolean` |
-| `newState` | `boolean` |
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputChangedPrimitive]](../wiki/Input#%5Binputchangedprimitive%5D)
-
-#### Defined in
-
-[src/input.ts:186](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L186)
-
-___
-
-### [InputChangedThreshold]
-
-▸ **[InputChangedThreshold]**(`state`, `newState`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `state` | `number` |
-| `newState` | `number` |
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputChangedThreshold]](../wiki/Input#%5Binputchangedthreshold%5D)
-
-#### Defined in
-
-[src/input.ts:190](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L190)
-
-___
-
-### [InputChangedVirtual]
-
-▸ **[InputChangedVirtual]**(): `boolean`
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputChangedVirtual]](../wiki/Input#%5Binputchangedvirtual%5D)
-
-#### Defined in
-
-[src/input.ts:182](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L182)
-
-___
-
-### [InputSetComparison]
-
-▸ **[InputSetComparison]**(): (`state`: `boolean`, `newState`: `boolean`) => `boolean`
-
-#### Returns
-
-`fn`
-
-▸ (`state`, `newState`): `boolean`
-
-##### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `state` | `boolean` |
-| `newState` | `boolean` |
-
-##### Returns
-
-`boolean`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputSetComparison]](../wiki/Input#%5Binputsetcomparison%5D)
-
-#### Defined in
-
-[src/input.ts:195](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L195)
-
-___
-
-### [InputSet]
-
-▸ **[InputSet]**(`state`): `void`
-
-Update the input's state and trigger all necessary callbacks.
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `state` | `boolean` |
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputSet]](../wiki/Input#%5Binputset%5D)
-
-#### Defined in
-
-[src/input.ts:211](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L211)
-
-___
-
-### [asyncIterator]
-
-▸ **[asyncIterator]**(): `AsyncIterator`<[`Momentary`](../wiki/Momentary), `any`, `undefined`\>
-
-#### Returns
-
-`AsyncIterator`<[`Momentary`](../wiki/Momentary), `any`, `undefined`\>
-
-#### Inherited from
-
-[Input](../wiki/Input).[[asyncIterator]](../wiki/Input#%5Basynciterator%5D)
-
-#### Defined in
-
-[src/input.ts:135](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L135)
-
-___
-
-### [custom]
-
-▸ **[custom]**(): `string`
-
-#### Returns
-
-`string`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[custom]](../wiki/Input#%5Bcustom%5D)
-
-#### Defined in
-
-[src/input.ts:127](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L127)
-
-___
-
-### [toPrimitive]
-
-▸ **[toPrimitive]**(`hint`): `string` \| `number`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `hint` | ``"string"`` \| ``"number"`` \| ``"default"`` |
-
-#### Returns
-
-`string` \| `number`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[toPrimitive]](../wiki/Input#%5Btoprimitive%5D)
-
-#### Defined in
-
-[src/input.ts:139](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L139)
-
-___
 
 ### addListener
 
@@ -606,7 +264,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:44](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L44)
+[src/input.ts:53](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L53)
 
 ___
 
@@ -749,7 +407,7 @@ Resolves on the next change to this input's state.
 
 #### Defined in
 
-[src/input.ts:78](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L78)
+[src/input.ts:101](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L101)
 
 ___
 
@@ -803,7 +461,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:37](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L37)
+[src/input.ts:46](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L46)
 
 ___
 
@@ -952,7 +610,7 @@ Resolves on the next change to this input's state.
 
 #### Defined in
 
-[src/input.ts:89](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L89)
+[src/input.ts:112](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L112)
 
 ___
 
@@ -1196,7 +854,7 @@ Render a convenient debugging string.
 
 #### Defined in
 
-[src/input.ts:98](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L98)
+[src/input.ts:121](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L121)
 
 ___
 

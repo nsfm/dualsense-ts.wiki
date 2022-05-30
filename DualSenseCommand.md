@@ -101,7 +101,7 @@
 
 #### Defined in
 
-[src/hid/command.ts:66](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L66)
+[src/hid/command.ts:66](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L66)
 
 ___
 
@@ -111,7 +111,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:67](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L67)
+[src/hid/command.ts:67](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L67)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:76](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L76)
+[src/hid/command.ts:76](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L76)
 
 ___
 
@@ -131,7 +131,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:77](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L77)
+[src/hid/command.ts:77](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L77)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:78](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L78)
+[src/hid/command.ts:78](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L78)
 
 ___
 
@@ -151,7 +151,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:79](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L79)
+[src/hid/command.ts:79](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L79)
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:80](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L80)
+[src/hid/command.ts:80](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L80)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:81](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L81)
+[src/hid/command.ts:81](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L81)
 
 ___
 
@@ -181,7 +181,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:82](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L82)
+[src/hid/command.ts:82](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L82)
 
 ___
 
@@ -191,7 +191,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:83](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L83)
+[src/hid/command.ts:83](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L83)
 
 ___
 
@@ -201,7 +201,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:68](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L68)
+[src/hid/command.ts:68](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L68)
 
 ___
 
@@ -211,7 +211,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:84](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L84)
+[src/hid/command.ts:84](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L84)
 
 ___
 
@@ -221,7 +221,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:85](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L85)
+[src/hid/command.ts:85](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L85)
 
 ___
 
@@ -231,7 +231,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:86](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L86)
+[src/hid/command.ts:86](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L86)
 
 ___
 
@@ -241,7 +241,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:87](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L87)
+[src/hid/command.ts:87](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L87)
 
 ___
 
@@ -251,7 +251,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:88](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L88)
+[src/hid/command.ts:88](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L88)
 
 ___
 
@@ -261,7 +261,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:89](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L89)
+[src/hid/command.ts:89](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L89)
 
 ___
 
@@ -271,7 +271,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:90](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L90)
+[src/hid/command.ts:90](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L90)
 
 ___
 
@@ -281,7 +281,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:91](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L91)
+[src/hid/command.ts:91](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L91)
 
 ___
 
@@ -291,7 +291,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:92](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L92)
+[src/hid/command.ts:92](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L92)
 
 ___
 
@@ -301,7 +301,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:69](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L69)
+[src/hid/command.ts:69](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L69)
 
 ___
 
@@ -311,7 +311,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:93](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L93)
+[src/hid/command.ts:93](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L93)
 
 ___
 
@@ -321,7 +321,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:94](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L94)
+[src/hid/command.ts:94](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L94)
 
 ___
 
@@ -331,7 +331,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:95](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L95)
+[src/hid/command.ts:95](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L95)
 
 ___
 
@@ -341,7 +341,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:96](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L96)
+[src/hid/command.ts:96](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L96)
 
 ___
 
@@ -351,7 +351,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:97](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L97)
+[src/hid/command.ts:97](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L97)
 
 ___
 
@@ -361,7 +361,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:98](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L98)
+[src/hid/command.ts:98](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L98)
 
 ___
 
@@ -371,7 +371,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:99](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L99)
+[src/hid/command.ts:99](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L99)
 
 ___
 
@@ -381,7 +381,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:100](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L100)
+[src/hid/command.ts:100](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L100)
 
 ___
 
@@ -391,7 +391,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:101](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L101)
+[src/hid/command.ts:101](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L101)
 
 ___
 
@@ -401,7 +401,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:70](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L70)
+[src/hid/command.ts:70](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L70)
 
 ___
 
@@ -411,7 +411,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:102](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L102)
+[src/hid/command.ts:102](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L102)
 
 ___
 
@@ -421,7 +421,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:103](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L103)
+[src/hid/command.ts:103](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L103)
 
 ___
 
@@ -431,7 +431,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:104](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L104)
+[src/hid/command.ts:104](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L104)
 
 ___
 
@@ -441,7 +441,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:105](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L105)
+[src/hid/command.ts:105](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L105)
 
 ___
 
@@ -451,7 +451,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:106](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L106)
+[src/hid/command.ts:106](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L106)
 
 ___
 
@@ -461,7 +461,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:107](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L107)
+[src/hid/command.ts:107](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L107)
 
 ___
 
@@ -471,7 +471,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:108](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L108)
+[src/hid/command.ts:108](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L108)
 
 ___
 
@@ -481,7 +481,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:109](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L109)
+[src/hid/command.ts:109](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L109)
 
 ___
 
@@ -491,7 +491,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:110](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L110)
+[src/hid/command.ts:110](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L110)
 
 ___
 
@@ -501,7 +501,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:71](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L71)
+[src/hid/command.ts:71](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L71)
 
 ___
 
@@ -511,7 +511,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:72](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L72)
+[src/hid/command.ts:72](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L72)
 
 ___
 
@@ -521,7 +521,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:73](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L73)
+[src/hid/command.ts:73](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L73)
 
 ___
 
@@ -531,7 +531,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:74](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L74)
+[src/hid/command.ts:74](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L74)
 
 ___
 
@@ -541,7 +541,7 @@ ___
 
 #### Defined in
 
-[src/hid/command.ts:75](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/command.ts#L75)
+[src/hid/command.ts:75](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/command.ts#L75)
 
 ___
 

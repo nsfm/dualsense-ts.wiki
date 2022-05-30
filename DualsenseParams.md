@@ -1,5 +1,7 @@
 # Interface: DualsenseParams
 
+Optional configuration for a controller and all nested inputs.
+
 ## Hierarchy
 
 - [`InputParams`](../wiki/InputParams)
@@ -34,9 +36,11 @@
 
 • `Optional` **circle**: [`InputParams`](../wiki/InputParams)
 
+Override settings for the circle button.
+
 #### Defined in
 
-[src/dualsense.ts:22](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L22)
+[src/dualsense.ts:48](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L48)
 
 ___
 
@@ -44,9 +48,11 @@ ___
 
 • `Optional` **create**: [`InputParams`](../wiki/InputParams)
 
+Override settings for the create button.
+
 #### Defined in
 
-[src/dualsense.ts:20](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L20)
+[src/dualsense.ts:40](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L40)
 
 ___
 
@@ -54,9 +60,11 @@ ___
 
 • `Optional` **cross**: [`InputParams`](../wiki/InputParams)
 
+Override settings for the cross button.
+
 #### Defined in
 
-[src/dualsense.ts:23](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L23)
+[src/dualsense.ts:52](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L52)
 
 ___
 
@@ -64,9 +72,11 @@ ___
 
 • `Optional` **dpad**: [`DpadParams`](../wiki/DpadParams)
 
+Override settings for the dpad/hat.
+
 #### Defined in
 
-[src/dualsense.ts:25](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L25)
+[src/dualsense.ts:60](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L60)
 
 ___
 
@@ -74,9 +84,14 @@ ___
 
 • `Optional` **hid**: ``null`` \| [`DualsenseHID`](../wiki/DualsenseHID)
 
+Override the DualsenseHID module for debugging purposes.
+When null, the controller will receive no input.
+
+Omit this option to achieve the default behavior.
+
 #### Defined in
 
-[src/dualsense.ts:14](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L14)
+[src/dualsense.ts:23](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L23)
 
 ___
 
@@ -90,7 +105,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:6](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L6)
+[src/input.ts:6](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L6)
 
 ___
 
@@ -98,9 +113,11 @@ ___
 
 • `Optional` **left**: [`UnisenseParams`](../wiki/UnisenseParams)
 
+Override settings for inputs on the left half of the controller.
+
 #### Defined in
 
-[src/dualsense.ts:26](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L26)
+[src/dualsense.ts:64](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L64)
 
 ___
 
@@ -108,9 +125,11 @@ ___
 
 • `Optional` **mute**: [`InputParams`](../wiki/InputParams)
 
+Override settings for the mute button.
+
 #### Defined in
 
-[src/dualsense.ts:18](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L18)
+[src/dualsense.ts:32](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L32)
 
 ___
 
@@ -124,7 +143,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:5](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L5)
+[src/input.ts:5](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L5)
 
 ___
 
@@ -132,9 +151,11 @@ ___
 
 • `Optional` **options**: [`InputParams`](../wiki/InputParams)
 
+Override settings for the options button.
+
 #### Defined in
 
-[src/dualsense.ts:19](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L19)
+[src/dualsense.ts:36](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L36)
 
 ___
 
@@ -148,7 +169,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:8](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L8)
+[src/input.ts:8](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L8)
 
 ___
 
@@ -156,9 +177,11 @@ ___
 
 • `Optional` **ps**: [`InputParams`](../wiki/InputParams)
 
+Override settings for the PS home button.
+
 #### Defined in
 
-[src/dualsense.ts:17](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L17)
+[src/dualsense.ts:28](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L28)
 
 ___
 
@@ -166,9 +189,11 @@ ___
 
 • `Optional` **right**: [`UnisenseParams`](../wiki/UnisenseParams)
 
+Override settings for inputs on the right half of the controller.
+
 #### Defined in
 
-[src/dualsense.ts:27](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L27)
+[src/dualsense.ts:68](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L68)
 
 ___
 
@@ -176,9 +201,11 @@ ___
 
 • `Optional` **square**: [`InputParams`](../wiki/InputParams)
 
+Override settings for the square button.
+
 #### Defined in
 
-[src/dualsense.ts:24](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L24)
+[src/dualsense.ts:56](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L56)
 
 ___
 
@@ -192,7 +219,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:7](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L7)
+[src/input.ts:7](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L7)
 
 ___
 
@@ -200,9 +227,11 @@ ___
 
 • `Optional` **touchpad**: [`InputParams`](../wiki/InputParams)
 
+Override settings for the touchpad.
+
 #### Defined in
 
-[src/dualsense.ts:28](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L28)
+[src/dualsense.ts:72](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L72)
 
 ___
 
@@ -210,6 +239,8 @@ ___
 
 • `Optional` **triangle**: [`InputParams`](../wiki/InputParams)
 
+Override settings for the triangle button.
+
 #### Defined in
 
-[src/dualsense.ts:21](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/dualsense.ts#L21)
+[src/dualsense.ts:44](https://github.com/nsfm/dualsense-ts/blob/913735c/src/dualsense.ts#L44)

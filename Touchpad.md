@@ -14,11 +14,6 @@
 
 ### Properties
 
-- [[InputChanged]](../wiki/Touchpad#%5Binputchanged%5D)
-- [[InputChildless]](../wiki/Touchpad#%5Binputchildless%5D)
-- [[InputIcon]](../wiki/Touchpad#%5Binputicon%5D)
-- [[InputName]](../wiki/Touchpad#%5Binputname%5D)
-- [[InputParent]](../wiki/Touchpad#%5Binputparent%5D)
 - [button](../wiki/Touchpad#button)
 - [direction](../wiki/Touchpad#direction)
 - [id](../wiki/Touchpad#id)
@@ -37,20 +32,10 @@
 
 ### Accessors
 
-- [[toStringTag]](../wiki/Touchpad#%5Btostringtag%5D)
 - [active](../wiki/Touchpad#active)
 
 ### Methods
 
-- [[InputAdopt]](../wiki/Touchpad#%5Binputadopt%5D)
-- [[InputChangedPrimitive]](../wiki/Touchpad#%5Binputchangedprimitive%5D)
-- [[InputChangedThreshold]](../wiki/Touchpad#%5Binputchangedthreshold%5D)
-- [[InputChangedVirtual]](../wiki/Touchpad#%5Binputchangedvirtual%5D)
-- [[InputSetComparison]](../wiki/Touchpad#%5Binputsetcomparison%5D)
-- [[InputSet]](../wiki/Touchpad#%5Binputset%5D)
-- [[asyncIterator]](../wiki/Touchpad#%5Basynciterator%5D)
-- [[custom]](../wiki/Touchpad#%5Bcustom%5D)
-- [[toPrimitive]](../wiki/Touchpad#%5Btoprimitive%5D)
 - [addListener](../wiki/Touchpad#addlistener)
 - [emit](../wiki/Touchpad#emit)
 - [eventNames](../wiki/Touchpad#eventnames)
@@ -89,98 +74,13 @@
 
 #### Overrides
 
-[Input](../wiki/Input).[constructor](../wiki/Input#constructor)
+Input&lt;Touchpad\&gt;.constructor
 
 #### Defined in
 
-[src/elements/touchpad.ts:24](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/touchpad.ts#L24)
+[src/elements/touchpad.ts:24](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/touchpad.ts#L24)
 
 ## Properties
-
-### [InputChanged]
-
-• **[InputChanged]**: (`state`: [`Touchpad`](../wiki/Touchpad), `newState`: [`Touchpad`](../wiki/Touchpad)) => `boolean`
-
-#### Type declaration
-
-▸ (`state`, `newState`): `boolean`
-
-##### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `state` | [`Touchpad`](../wiki/Touchpad) |
-| `newState` | [`Touchpad`](../wiki/Touchpad) |
-
-##### Returns
-
-`boolean`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputChanged]](../wiki/Input#%5Binputchanged%5D)
-
-#### Defined in
-
-[src/input.ts:124](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L124)
-
-___
-
-### [InputChildless]
-
-• **[InputChildless]**: `boolean` = `true`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputChildless]](../wiki/Input#%5Binputchildless%5D)
-
-#### Defined in
-
-[src/input.ts:158](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L158)
-
-___
-
-### [InputIcon]
-
-• `Readonly` **[InputIcon]**: `string`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputIcon]](../wiki/Input#%5Binputicon%5D)
-
-#### Defined in
-
-[src/input.ts:153](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L153)
-
-___
-
-### [InputName]
-
-• `Readonly` **[InputName]**: `string`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputName]](../wiki/Input#%5Binputname%5D)
-
-#### Defined in
-
-[src/input.ts:150](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L150)
-
-___
-
-### [InputParent]
-
-• `Optional` **[InputParent]**: [`Input`](../wiki/Input)<`unknown`\>
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputParent]](../wiki/Input#%5Binputparent%5D)
-
-#### Defined in
-
-[src/input.ts:156](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L156)
-
-___
 
 ### button
 
@@ -188,7 +88,7 @@ ___
 
 #### Defined in
 
-[src/elements/touchpad.ts:22](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/touchpad.ts#L22)
+[src/elements/touchpad.ts:22](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/touchpad.ts#L22)
 
 ___
 
@@ -198,7 +98,7 @@ ___
 
 #### Defined in
 
-[src/elements/touchpad.ts:38](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/touchpad.ts#L38)
+[src/elements/touchpad.ts:38](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/touchpad.ts#L38)
 
 ___
 
@@ -212,7 +112,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:58](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L58)
+[src/input.ts:70](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L70)
 
 ___
 
@@ -220,13 +120,15 @@ ___
 
 • **lastChange**: `number`
 
+Timestamp of the last received input that changed the state.
+
 #### Inherited from
 
 [Input](../wiki/Input).[lastChange](../wiki/Input#lastchange)
 
 #### Defined in
 
-[src/input.ts:61](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L61)
+[src/input.ts:75](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L75)
 
 ___
 
@@ -234,13 +136,15 @@ ___
 
 • **lastInput**: `number`
 
+Timestamp of the last received input, even if it didn't change the state.
+
 #### Inherited from
 
 [Input](../wiki/Input).[lastInput](../wiki/Input#lastinput)
 
 #### Defined in
 
-[src/input.ts:64](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L64)
+[src/input.ts:80](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L80)
 
 ___
 
@@ -250,11 +154,11 @@ ___
 
 #### Overrides
 
-[Input](../wiki/Input).[state](../wiki/Input#state)
+Input.state
 
 #### Defined in
 
-[src/elements/touchpad.ts:6](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/touchpad.ts#L6)
+[src/elements/touchpad.ts:6](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/touchpad.ts#L6)
 
 ___
 
@@ -262,13 +166,15 @@ ___
 
 • **threshold**: `number` = `0`
 
+Ignore state changes smaller than this threshold (numeric inputs only).
+
 #### Inherited from
 
 [Input](../wiki/Input).[threshold](../wiki/Input#threshold)
 
 #### Defined in
 
-[src/input.ts:67](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L67)
+[src/input.ts:85](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L85)
 
 ___
 
@@ -278,7 +184,7 @@ ___
 
 #### Defined in
 
-[src/elements/touchpad.ts:18](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/touchpad.ts#L18)
+[src/elements/touchpad.ts:18](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/touchpad.ts#L18)
 
 ___
 
@@ -288,7 +194,7 @@ ___
 
 #### Defined in
 
-[src/elements/touchpad.ts:20](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/touchpad.ts#L20)
+[src/elements/touchpad.ts:20](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/touchpad.ts#L20)
 
 ___
 
@@ -298,7 +204,7 @@ ___
 
 #### Defined in
 
-[src/elements/touchpad.ts:19](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/touchpad.ts#L19)
+[src/elements/touchpad.ts:19](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/touchpad.ts#L19)
 
 ___
 
@@ -308,7 +214,7 @@ ___
 
 #### Defined in
 
-[src/elements/touchpad.ts:21](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/touchpad.ts#L21)
+[src/elements/touchpad.ts:21](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/touchpad.ts#L21)
 
 ___
 
@@ -378,24 +284,6 @@ node_modules/@types/node/events.d.ts:300
 
 ## Accessors
 
-### [toStringTag]
-
-• `get` **[toStringTag]**(): `string`
-
-#### Returns
-
-`string`
-
-#### Inherited from
-
-Input.\_\_@toStringTag@66
-
-#### Defined in
-
-[src/input.ts:145](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L145)
-
-___
-
 ### active
 
 • `get` **active**(): `boolean`
@@ -410,215 +298,9 @@ Input.active
 
 #### Defined in
 
-[src/elements/touchpad.ts:8](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/elements/touchpad.ts#L8)
+[src/elements/touchpad.ts:8](https://github.com/nsfm/dualsense-ts/blob/913735c/src/elements/touchpad.ts#L8)
 
 ## Methods
-
-### [InputAdopt]
-
-▸ **[InputAdopt]**(): `void`
-
-Cascade events from nested Inputs.
-And decide if this is the root Input.
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputAdopt]](../wiki/Input#%5Binputadopt%5D)
-
-#### Defined in
-
-[src/input.ts:164](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L164)
-
-___
-
-### [InputChangedPrimitive]
-
-▸ **[InputChangedPrimitive]**(`state`, `newState`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `state` | [`Touchpad`](../wiki/Touchpad) |
-| `newState` | [`Touchpad`](../wiki/Touchpad) |
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputChangedPrimitive]](../wiki/Input#%5Binputchangedprimitive%5D)
-
-#### Defined in
-
-[src/input.ts:186](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L186)
-
-___
-
-### [InputChangedThreshold]
-
-▸ **[InputChangedThreshold]**(`state`, `newState`): `boolean`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `state` | `number` |
-| `newState` | `number` |
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputChangedThreshold]](../wiki/Input#%5Binputchangedthreshold%5D)
-
-#### Defined in
-
-[src/input.ts:190](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L190)
-
-___
-
-### [InputChangedVirtual]
-
-▸ **[InputChangedVirtual]**(): `boolean`
-
-#### Returns
-
-`boolean`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputChangedVirtual]](../wiki/Input#%5Binputchangedvirtual%5D)
-
-#### Defined in
-
-[src/input.ts:182](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L182)
-
-___
-
-### [InputSetComparison]
-
-▸ **[InputSetComparison]**(): (`state`: [`Touchpad`](../wiki/Touchpad), `newState`: [`Touchpad`](../wiki/Touchpad)) => `boolean`
-
-#### Returns
-
-`fn`
-
-▸ (`state`, `newState`): `boolean`
-
-##### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `state` | [`Touchpad`](../wiki/Touchpad) |
-| `newState` | [`Touchpad`](../wiki/Touchpad) |
-
-##### Returns
-
-`boolean`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputSetComparison]](../wiki/Input#%5Binputsetcomparison%5D)
-
-#### Defined in
-
-[src/input.ts:195](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L195)
-
-___
-
-### [InputSet]
-
-▸ **[InputSet]**(`state`): `void`
-
-Update the input's state and trigger all necessary callbacks.
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `state` | [`Touchpad`](../wiki/Touchpad) |
-
-#### Returns
-
-`void`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[InputSet]](../wiki/Input#%5Binputset%5D)
-
-#### Defined in
-
-[src/input.ts:211](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L211)
-
-___
-
-### [asyncIterator]
-
-▸ **[asyncIterator]**(): `AsyncIterator`<[`Touchpad`](../wiki/Touchpad), `any`, `undefined`\>
-
-#### Returns
-
-`AsyncIterator`<[`Touchpad`](../wiki/Touchpad), `any`, `undefined`\>
-
-#### Inherited from
-
-[Input](../wiki/Input).[[asyncIterator]](../wiki/Input#%5Basynciterator%5D)
-
-#### Defined in
-
-[src/input.ts:135](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L135)
-
-___
-
-### [custom]
-
-▸ **[custom]**(): `string`
-
-#### Returns
-
-`string`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[custom]](../wiki/Input#%5Bcustom%5D)
-
-#### Defined in
-
-[src/input.ts:127](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L127)
-
-___
-
-### [toPrimitive]
-
-▸ **[toPrimitive]**(`hint`): `string` \| `number`
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `hint` | ``"string"`` \| ``"number"`` \| ``"default"`` |
-
-#### Returns
-
-`string` \| `number`
-
-#### Inherited from
-
-[Input](../wiki/Input).[[toPrimitive]](../wiki/Input#%5Btoprimitive%5D)
-
-#### Defined in
-
-[src/input.ts:139](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L139)
-
-___
 
 ### addListener
 
@@ -670,7 +352,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:44](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L44)
+[src/input.ts:53](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L53)
 
 ___
 
@@ -813,7 +495,7 @@ Resolves on the next change to this input's state.
 
 #### Defined in
 
-[src/input.ts:78](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L78)
+[src/input.ts:101](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L101)
 
 ___
 
@@ -867,7 +549,7 @@ ___
 
 #### Defined in
 
-[src/input.ts:37](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L37)
+[src/input.ts:46](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L46)
 
 ___
 
@@ -1016,7 +698,7 @@ Resolves on the next change to this input's state.
 
 #### Defined in
 
-[src/input.ts:89](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L89)
+[src/input.ts:112](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L112)
 
 ___
 
@@ -1260,7 +942,7 @@ Render a convenient debugging string.
 
 #### Defined in
 
-[src/input.ts:98](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/input.ts#L98)
+[src/input.ts:121](https://github.com/nsfm/dualsense-ts/blob/913735c/src/input.ts#L121)
 
 ___
 

@@ -57,7 +57,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[src/hid/dualsense_hid.ts:111](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/dualsense_hid.ts#L111)
+[src/hid/dualsense_hid.ts:111](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/dualsense_hid.ts#L111)
 
 ## Properties
 
@@ -67,7 +67,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[src/hid/dualsense_hid.ts:61](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/dualsense_hid.ts#L61)
+[src/hid/dualsense_hid.ts:61](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/dualsense_hid.ts#L61)
 
 ___
 
@@ -143,7 +143,7 @@ ___
 
 #### Defined in
 
-[src/hid/dualsense_hid.ts:109](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/dualsense_hid.ts#L109)
+[src/hid/dualsense_hid.ts:109](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/dualsense_hid.ts#L109)
 
 ___
 
@@ -153,7 +153,7 @@ ___
 
 #### Defined in
 
-[src/hid/dualsense_hid.ts:108](https://github.com/nsfm/dualsense-ts/blob/6dc1604/src/hid/dualsense_hid.ts#L108)
+[src/hid/dualsense_hid.ts:108](https://github.com/nsfm/dualsense-ts/blob/913735c/src/hid/dualsense_hid.ts#L108)
 
 ## Methods
 
